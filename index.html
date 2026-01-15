@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Frontend Mentor | [Challenge Name Here]</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body
+    class="m-0 p-0 bg-slate-800 h-min-screen items-center flex justify-center"
+  >
+    <div class="container bg-slate-800 w-[1100px] items-center justify-center">
+      <div class="header flex flex-col justify-between p-8 w-full md:flex-row">
+        <div class="header1">
+          <h1 class="text-white text-2xl font-bold">Social Media Dashboard</h1>
+          <p class="opacity-80 text-white">Total Followers: 23,004</p>
+        </div>
+        <div class="header2 flex items-center gap-5 pr-20">
+          <p class="text-slate-400">Dark Mode</p>
+          <input class="w-6 scale-150" type="range" min="0" max="1" value="0" />
+        </div>
+      </div>
+      <div class="content flex gap-10 flex-col md:flex-row pl-16">
+        <div
+          class="top bg-slate-700 rounded-sm size-[200px] flex flex-col items-center border-t-3 border-blue-500"
+        >
+          <div class="head flex items-center pt-3">
+            <img class="size-[20px]" src="images/icon-facebook.svg" />
+            <p class="text-slate-400 pl-2">@nathanf</p>
+          </div>
+          <h1 class="text-white text-5xl font-bold pt-7">1987</h1>
+          <p class="text-slate-400">Followers</p>
+          <p class="text-green-500 font-medium text-[12px] pt-7">+12 Today</p>
+        </div>
+        <div
+          class="top bg-slate-700 rounded-sm size-[200px] flex flex-col items-center border-t-3 border-blue-500"
+        >
+          <div class="head flex items-center pt-3">
+            <img class="size-[20px]" src="images/icon-twitter.svg" />
+            <p class="text-slate-400 pl-2">@nathanf</p>
+          </div>
+          <h1 class="text-white text-5xl font-bold pt-7">1044</h1>
+          <p class="text-slate-400">Followers</p>
+          <p class="text-green-500 font-medium text-[12px] pt-7">+99 Today</p>
+        </div>
+        <div
+          class="top bg-slate-700 rounded-sm size-[200px] flex flex-col items-center border-t-3 border-red-500"
+        >
+          <div class="head flex items-center pt-3">
+            <img class="size-[20px]" src="images/icon-instagram.svg" />
+            <p class="text-slate-400 pl-2">@nathanf</p>
+          </div>
+          <h1 class="text-white text-5xl font-bold pt-7">11k</h1>
+          <p class="text-slate-400">Followers</p>
+          <p class="text-green-500 font-medium text-[12px] pt-7">+1099 Today</p>
+        </div>
+        <div
+          class="top bg-slate-700 rounded-sm size-[200px] flex flex-col items-center border-t-3 border-red-700"
+        >
+          <div class="head flex items-center pt-3">
+            <img class="size-[20px]" src="images/icon-youtube.svg" />
+            <p class="text-slate-400 pl-2">Nathan F.</p>
+          </div>
+          <h1 class="text-white text-5xl font-bold pt-7">8239</h1>
+          <p class="text-slate-400">SUBSCRIBERS</p>
+          <p class="text-red-500 font-medium text-[12px] pt-7">-144 Today</p>
+        </div>
+      </div>
+      <div class="center">
+        <h1 class="text-white text-2xl font-bold pl-10 pt-14">
+          Overview - Today
+        </h1>
+      </div>
+      <div class="bottom flex gap-10 flex-col md:flex-row pl-16 pt-7 pb-10">
+        <div class="first flex gap-5 flex-col">
+          <div
+            class="one w-[200px] h-[100px] bg-slate-700 rounded-sm items-center"
+          >
+            <div class="page flex justify-between p-3">
+              <p class="text-slate-400">Page Views</p>
+              <img class="size-4" src="images/icon-facebook.svg" />
+            </div>
+            <div class="page2 flex justify-between p-3 items-center">
+              <h1 class="text-white text-3xl font-bold">87</h1>
+              <p class="text-green-500 w-[7px] pr-7">+3%</p>
+            </div>
+          </div>
+          <div
+            class="one w-[200px] h-[100px] bg-slate-700 rounded-sm items-center"
+          >
+            <div class="page flex justify-between p-3">
+              <p class="text-slate-400">Retweets</p>
+              <img class="size-4" src="images/icon-twitter.svg" />
+            </div>
+            <div class="page2 flex justify-between p-3 items-center">
+              <h1 class="text-white text-3xl font-bold">117</h1>
+              <p class="text-green-500 w-[7px] pr-12">+303%</p>
+            </div>
+          </div>
+        </div>
+        <div class="first flex gap-5 flex-col">
+          <div
+            class="one w-[200px] h-[100px] bg-slate-700 rounded-sm items-center"
+          >
+            <div class="page flex justify-between p-3">
+              <p class="text-slate-400">Likes</p>
+              <img class="size-4" src="images/icon-facebook.svg" />
+            </div>
+            <div class="page2 flex justify-between p-3 items-center">
+              <h1 class="text-white text-3xl font-bold">52</h1>
+              <p class="text-red-500 w-[7px] pr-7">-2%</p>
+            </div>
+          </div>
+          <div
+            class="one w-[200px] h-[100px] bg-slate-700 rounded-sm items-center"
+          >
+            <div class="page flex justify-between p-3">
+              <p class="text-slate-400">Likes</p>
+              <img class="size-4" src="images/icon-twitter.svg" />
+            </div>
+            <div class="page2 flex justify-between p-3 items-center">
+              <h1 class="text-white text-3xl font-bold">507</h1>
+              <p class="text-green-500 w-[7px] pr-12">+553%</p>
+            </div>
+          </div>
+        </div>
+        <div class="first flex gap-5 flex-col">
+          <div
+            class="one w-[200px] h-[100px] bg-slate-700 rounded-sm items-center"
+          >
+            <div class="page flex justify-between p-3">
+              <p class="text-slate-400">Likes</p>
+              <img class="size-4" src="images/icon-instagram.svg" />
+            </div>
+            <div class="page2 flex justify-between p-3 items-center">
+              <h1 class="text-white text-3xl font-bold">5462</h1>
+              <p class="text-green-500">+2257%</p>
+            </div>
+          </div>
+          <div
+            class="one w-[200px] h-[100px] bg-slate-700 rounded-sm items-center"
+          >
+            <div class="page flex justify-between p-3">
+              <p class="text-slate-400">Likes</p>
+              <img class="size-4" src="images/icon-youtube.svg" />
+            </div>
+            <div class="page2 flex justify-between p-3 items-center">
+              <h1 class="text-white text-3xl font-bold">107</h1>
+              <p class="text-red-500">-19%</p>
+            </div>
+          </div>
+        </div>
+        <div class="first flex gap-5 flex-col">
+          <div
+            class="one w-[200px] h-[100px] bg-slate-700 rounded-sm items-center"
+          >
+            <div class="page flex justify-between p-3">
+              <p class="text-slate-400">Profile Views</p>
+              <img class="size-4" src="images/icon-instagram.svg" />
+            </div>
+            <div class="page2 flex justify-between p-3 items-center">
+              <h1 class="text-white text-3xl font-bold">52k</h1>
+              <p class="text-green-500">+1375%</p>
+            </div>
+          </div>
+          <div
+            class="one w-[200px] h-[100px] bg-slate-700 rounded-sm items-center"
+          >
+            <div class="page flex justify-between p-3">
+              <p class="text-slate-400">Total Views</p>
+              <img class="size-4" src="images/icon-youtube.svg" />
+            </div>
+            <div class="page2 flex justify-between p-3 items-center">
+              <h1 class="text-white text-3xl font-bold">1407</h1>
+              <p class="text-red-500">-12%</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Social Media Dashboard Total Followers: 23,004 Dark Mode @nathanf 1987
+    Followers 12 Today @nathanf 1044 Followers 99 Today @realnathanf 11k
+    Followers 1099 Today Nathan F. 8239 Subscribers 144 Today Overview - Today
+    Page Views 87 3% Likes 52 2% Likes 5462 2257% Profile Views 52k 1375%
+    Retweets 117 303% Likes 507 553% Likes 107 19% Total Views 1407 12%-->
+  </body>
+</html>
